@@ -2,6 +2,19 @@
 
 Pulse is a desktop load tester for HTTP and HTTPS APIs on Windows x64. Build a multi-step workflow, try it with one user, then run it under load and inspect latency, throughput and errors by step.
 
+## Download Pulse for Windows x64
+
+Choose one of the following builds from the [latest release](https://github.com/MohnishReddy/pulse-load-testing-tool/releases/latest).
+
+| Download | How to use it |
+| --- | --- |
+| [Windows installer (PulseSetup.exe)](https://github.com/MohnishReddy/pulse-load-testing-tool/releases/latest/download/PulseSetup.exe) | Run once to install Pulse for your Windows account and add a Start menu shortcut. |
+| [Portable app (Pulse.exe)](https://github.com/MohnishReddy/pulse-load-testing-tool/releases/latest/download/Pulse.exe) | Save the file and double-click it to run without installing. |
+
+Both builds are unsigned, require Microsoft Edge WebView2 Runtime and share the same local workflows. You only need one executable. The [SHA-256 checksums](https://github.com/MohnishReddy/pulse-load-testing-tool/releases/latest/download/SHA256SUMS.txt) let you verify your download.
+
+For your first run, select **Local demo** and click **Try once → Start**. The sample workflow runs inside Pulse.
+
 **[Read the user guide](GUIDE.md)** · [Run the local demo](GUIDE.md#run-the-demo) · [Build from source](#build-from-source)
 
 ## What you can do
@@ -12,12 +25,6 @@ Pulse is a desktop load tester for HTTP and HTTPS APIs on Windows x64. Build a m
 - Track a running test, compare results with thresholds and export CSV or JSON summaries.
 
 Pulse uses Go, Wails, React and SQLite. The UI and demo run inside the desktop app. No browser tab or local control server is required.
-
-## Run Pulse
-
-If you already have a Windows build, open **Pulse.exe** directly or run **PulseSetup.exe** for a per-user installation and Start menu shortcut. Both use the same data. The builds are unsigned and require Microsoft Edge WebView2 Runtime.
-
-A Git checkout contains source code. Build it first to create the two executables.
 
 ## Build from source
 
