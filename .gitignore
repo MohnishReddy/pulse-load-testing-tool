@@ -1,0 +1,30 @@
+# Dependencies and generated assets
+node_modules/
+dist/
+public/app.js
+*.exe
+*.syso
+*.test
+*.out
+test-results/
+layout.png
+
+# Local state, datasets and reports
+*.db
+*.db-*
+*.sqlite*
+*.csv
+summary.json
+reports/
+*.log
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,18 @@
+{
+  "dependencies": {
+    "esbuild": "^0.21.5",
+    "lucide-react": "^0.468.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "prettier": "^3.3.3"
+  },
+  "scripts": {
+    "build": "powershell.exe -NoProfile -File ./build.ps1",
+    "test": "go test -tags desktop,production ./...",
+    "smoke": "node smoke.cjs"
+  },
+  "name": "pulse-load-testing-tool",
+  "private": true
+}
